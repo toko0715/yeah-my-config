@@ -1,0 +1,52 @@
+
+* {
+    wallbash-pry1:            #020D35E6;
+    wallbash-txt1:            #FFFFFFE6;
+    wallbash-1xa1:            #293252E6;
+    wallbash-1xa2:            #3A446BE6;
+    wallbash-1xa3:            #4B567DE6;
+    wallbash-1xa4:            #57638FE6;
+    wallbash-1xa5:            #6573A3E6;
+    wallbash-1xa6:            #7A8AC2E6;
+    wallbash-1xa7:            #9AAAE6E6;
+    wallbash-1xa8:            #AAB9F0E6;
+    wallbash-1xa9:            #CCD7FFE6;
+
+    wallbash-pry2:            #102262B3;
+    wallbash-txt2:            #FFFFFFE6;
+    wallbash-2xa1:            #293252E6;
+    wallbash-2xa2:            #3A456BE6;
+    wallbash-2xa3:            #4B567DE6;
+    wallbash-2xa4:            #57638FE6;
+    wallbash-2xa5:            #6573A3E6;
+    wallbash-2xa6:            #7A8AC2E6;
+    wallbash-2xa7:            #9AAAE6E6;
+    wallbash-2xa8:            #AAB9F0E6;
+    wallbash-2xa9:            #CCD7FFE6;
+
+    wallbash-pry3:            #5194C2B3;
+    wallbash-txt3:            #141312E6;
+    wallbash-3xa1:            #294152E6;
+    wallbash-3xa2:            #3A576BE6;
+    wallbash-3xa3:            #4B697DE6;
+    wallbash-3xa4:            #57788FE6;
+    wallbash-3xa5:            #658AA3E6;
+    wallbash-3xa6:            #7AA5C2E6;
+    wallbash-3xa7:            #9AC7E6E6;
+    wallbash-3xa8:            #AAD3F0E6;
+    wallbash-3xa9:            #CCEAFFE6;
+
+    wallbash-pry4:            #AB19C5B3;
+    wallbash-txt4:            #FFFFFFE6;
+    wallbash-4xa1:            #4B2952E6;
+    wallbash-4xa2:            #643A6BE6;
+    wallbash-4xa3:            #754B7DE6;
+    wallbash-4xa4:            #86578FE6;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+    wallbash-4xa5:            #9A65A3E6;
+    wallbash-4xa6:            #B77AC2E6;
+    wallbash-4xa7:            #DA9AE6E6;
+    wallbash-4xa8:            #E5AAF0E6;
+    wallbash-4xa9:            #F7CCFFE6;
+
+
+}

@@ -1,0 +1,9 @@
+/* User custom styles */
+
+@define-color sw-cc-bg #07000F;
+@define-color sw-cc-border-color #7966aa;
+@define-color sw-noti-window-bg #07000F;
+@define-color sw-noti-window-br #7966aa;
+@define-color sw-noti-window-txt #efe5ff;
+@define-color sw-noti-bg-hover #34204f;
+@define-color sw-msg-body #d6c5ee;

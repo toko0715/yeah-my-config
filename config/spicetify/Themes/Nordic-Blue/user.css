@@ -1,0 +1,208 @@
+/* HyDE Nordic Blue, using the local Kitty background and terminal-style panels. */
+:root {
+    --nordic-panel: #07000f;
+    --nordic-mono: "JetBrains Mono", "CaskaydiaCove Nerd Font", ui-monospace, monospace;
+    --nordic-line: rgba(169, 157, 232, 0.34);
+    --nordic-hover: rgba(169, 157, 232, 0.10);
+    --nordic-selected: rgba(196, 182, 255, 0.18);
+}
+
+body,
+#main {
+    background: var(--spice-main);
+}
+
+#main {
+    font-family: var(--nordic-mono);
+}
+
+#main,
+#main [class*="encore-"] {
+    --encore-body-font-stack: var(--nordic-mono);
+    --encore-title-font-stack: var(--nordic-mono);
+}
+
+:is(#global-nav-bar, #Desktop_LeftSidebar_Id, #main-view, .Root__right-sidebar, [data-testid="now-playing-bar"]) {
+    background: var(--spice-main);
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1px var(--nordic-line);
+}
+
+#global-nav-bar {
+    box-shadow: inset 0 -1px var(--nordic-line);
+}
+
+.main-topBar-background {
+    background: var(--spice-main);
+    box-shadow: none;
+}
+
+/* Apply the palette to the app surfaces even when another style sets their color. */
+html body #main,
+html body #main :is(#global-nav-bar, #Desktop_LeftSidebar_Id, #main-view,
+    .main-view-container, .main-view-container__scroll-node,
+    .main-view-container__scroll-node-child, .Root__right-sidebar,
+    [data-testid="now-playing-bar"], .main-topBar-background,
+    .main-home-filterChipsContainer, .main-home-homeHeaderBackground) {
+    --background-base: var(--nordic-panel) !important;
+    --background-highlight: #1a1028 !important;
+    --background-elevated-base: #12091d !important;
+    background: var(--nordic-panel) !important;
+}
+
+[data-testid="home-page"]::before {
+    content: "❯ ~/spotify" / "";
+    display: block;
+    padding: 0.9rem clamp(1rem, 3vw, 2rem) 0.5rem;
+    color: var(--spice-button);
+    font: 600 clamp(0.875rem, 2vw, 1.125rem) / 1.4 var(--nordic-mono);
+}
+
+:is([data-testid="home-page"], #Desktop_LeftSidebar_Id) img {
+    border-radius: 2px;
+}
+
+.main-trackList-trackListRow {
+    border-radius: 2px;
+}
+
+.main-trackList-trackListRow:hover {
+    background-color: var(--nordic-hover);
+}
+
+.main-trackList-trackListRow.main-trackList-selected {
+    background-color: var(--nordic-selected);
+}
+
+[data-testid="now-playing-bar"] .progress-bar {
+    --progress-bar-height: 7px;
+    --progress-bar-radius: 0px;
+}
+
+[data-testid="now-playing-bar"] .x-progressBar-progressBarBg {
+    background-color: var(--spice-highlight-elevated);
+}
+
+[data-testid="now-playing-bar"] .x-progressBar-fillColor {
+    background-color: var(--spice-button);
+}
+
+button[data-testid="control-button-playpause"] {
+    background-color: var(--spice-button);
+    color: var(--spice-main);
+}
+
+button[data-testid="control-button-playpause"]:hover {
+    background-color: var(--spice-button-active);
+}
+
+button[data-testid="control-button-playpause"]:focus-visible {
+    outline: 2px solid var(--spice-button-active);
+    outline-offset: 3px;
+}
+
+/* Spotify's native grid. Keep the original areas for banners and optional panels. */
+@media (min-width: 880px) {
+    .PbMBx95owTmQYYdfnp3j:has(> #global-nav-bar:not(.FyyrQRrOaAFNukXPE6sg)):has(> #Desktop_LeftSidebar_Id):not([data-transition], [data-transition] *) {
+        grid-template-areas:
+            "top-banner top-banner top-banner"
+            "global-nav main-view right-sidebar"
+            "left-sidebar main-view right-sidebar"
+            "now-playing-bar now-playing-bar now-playing-bar";
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        grid-template-rows: auto auto minmax(0, 1fr) auto;
+    }
+
+    .PbMBx95owTmQYYdfnp3j:has(> #Desktop_LeftSidebar_Id):not([data-transition], [data-transition] *) > #global-nav-bar:not(.FyyrQRrOaAFNukXPE6sg) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas: "links account" "search search";
+        gap: 6px;
+        height: auto;
+        min-width: 0;
+        padding: 6px;
+        align-self: start;
+        box-shadow: inset 0 0 0 1px var(--nordic-line);
+        contain: inline-size;
+
+        /* Children retain their native handlers and responsive controls. */
+        & > .JY1SfrZ5HSbcPdHjWdF3 {
+            grid-area: links;
+            min-width: 0;
+            flex-wrap: wrap;
+        }
+
+        & > .gfH6yDykeeiL1y60Qzof {
+            grid-area: search;
+            position: static;
+            justify-content: flex-start;
+        }
+
+        & .q6Ktr6tnG7LD6lULs88i {
+            width: 100%;
+            min-width: 0;
+        }
+
+        & > :last-child {
+            grid-area: account;
+            justify-self: end;
+        }
+
+        & .q0FidAZWryX6_3wcKwT4 {
+            margin: 0;
+        }
+    }
+}
+
+/* Put the controls above the native seek slider and its time readouts. */
+@media (min-width: 680px) {
+    .G0r21Xb5HbCgpzJwqiev {
+        margin: 0;
+        padding: 0;
+    }
+
+    [data-testid="now-playing-bar"] .dhrE1Mg11rVzWEJ5Xy84:has([data-testid="player-controls"] > .DSUa8XQQdkK79aqNQWKv) {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+        grid-template-rows: minmax(44px, auto) auto;
+        align-items: center;
+        column-gap: 8px;
+        height: auto;
+        min-height: 72px;
+        padding: 3px 10px 5px;
+    }
+
+    .dhrE1Mg11rVzWEJ5Xy84:has([data-testid="player-controls"] > .DSUa8XQQdkK79aqNQWKv) {
+        & > .GT3btISbKLXrhHILRLON {
+            grid-area: 1 / 1;
+            width: 100%;
+            min-width: 0;
+            padding-inline-start: 0;
+        }
+
+        & > .Fv_NJY1uLWlqyJ8IKpAP,
+        & [data-testid="player-controls"] {
+            display: contents;
+        }
+
+        & [data-testid="player-controls"] > :first-child {
+            grid-area: 1 / 2;
+        }
+
+        & > ._rXd41iaM5t1x5IDLxCJ {
+            grid-area: 1 / 3;
+            width: auto;
+            min-width: 0;
+        }
+
+        & .DSUa8XQQdkK79aqNQWKv {
+            grid-area: 2 / 1 / 3 / -1;
+            min-width: 0;
+        }
+    }
+
+    /* The optional secondary layer uses a fixed height in the stock player. */
+    [data-testid="now-playing-bar"] .zLTrg3jm_nxRmUloSZEs.EVl57LyMx_Y6QaMvy7rK {
+        height: auto;
+    }
+}

@@ -1,0 +1,5 @@
+HYDE_THEME="Nordic Blue"
+HYPR_SHADER="disable"
+WAYBAR_LAYOUT_PATH="/home/jheremy/.local/share/waybar/layouts/hyprdots/02.jsonc"
+WAYBAR_LAYOUT_NAME="02"
+WAYBAR_STYLE_PATH="/home/jheremy/.local/share/waybar/styles/hyprdots.css"

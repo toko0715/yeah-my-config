@@ -1,0 +1,26 @@
+    {
+      "manifest_version": 3,
+      "version": "1.0",
+      "name": "Wallbash Theme",
+      "theme": {
+        "images": {
+          "theme_ntp_background" : "images/theme_ntp_background_norepeat.png"
+        },
+        "colors": {
+          "frame": [59, 66, 80],
+          "frame_inactive": [59, 66, 80],
+          "toolbar": [204, 221, 255],
+          "ntp_text": [255, 255, 255],
+          "ntp_link": [204, 221, 255],
+          "ntp_section": [106, 139, 175],
+          "button_background": [255, 255, 255],
+          "toolbar_button_icon": [255, 255, 255],
+          "toolbar_text": [255, 255, 255],
+          "omnibox_background": [59, 66, 80],
+          "omnibox_text": [255, 255, 255]
+        },
+        "properties": {
+          "ntp_background_alignment": "bottom"
+        }
+      }
+    }

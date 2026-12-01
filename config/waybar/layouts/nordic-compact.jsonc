@@ -1,0 +1,19 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "reload_style_on_change": true,
+    "include": ["$XDG_CONFIG_HOME/waybar/includes/includes.json"],
+    "modules-left": ["custom/hyde-menu", "cpu", "memory", "hyprland/workspaces"],
+    "modules-center": [],
+    "modules-right": ["custom/spotify-launcher", "tray", "pulseaudio", "network", "battery", "clock", "custom/power"],
+    "custom/spotify-launcher": {
+        "format": "",
+        "tooltip-format": "Abrir Spotify",
+        "on-click": "gtk-launch spotify"
+    },
+    "hyprland/workspaces": {
+        "format": "{name}",
+        "sort-by-number": true
+    }
+}

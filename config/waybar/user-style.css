@@ -1,0 +1,30 @@
+/* User custom styles */
+
+window#waybar {
+    background: rgba(7, 0, 15, 0.74);
+    color: #efe5ff;
+}
+
+window#waybar.top label.module,
+#workspaces {
+    background: rgba(24, 14, 38, 0.92);
+    border-radius: 8px;
+    margin: 2px;
+    padding: 0 8px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: #d6c5ee;
+}
+
+#workspaces button.active {
+    background: #503271;
+    color: #f6ecff;
+}
+
+#cpu { color: #f3a69e; }
+#memory { color: #e9c98b; }
+#pulseaudio { color: #a7b6f5; }
+#network { color: #d1a7ed; }
+#clock { color: #efe5ff; }
